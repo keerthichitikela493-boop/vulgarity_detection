@@ -1,0 +1,7 @@
+__pycache__
+.vscode
+IndicLID-master
+lid.176.bin
+profan_words.json
+test_indiclid.py
+.env
